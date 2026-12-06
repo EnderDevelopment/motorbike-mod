@@ -1,0 +1,18 @@
+{
+  "format_version": "1.8.0",
+  "minecraft:client_entity": {
+    "description": {
+      "identifier": "enderdev:motorbike",
+      "materials": {
+        "default": "entity_alphatest"
+      },
+      "textures": {
+        "default": "textures/entity/motorbike"
+      },
+      "geometry": {
+        "default": "geometry.motorbike"
+      },
+      "render_controllers": ["controller.render.default"]
+    }
+  }
+}

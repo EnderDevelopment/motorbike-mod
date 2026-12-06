@@ -1,0 +1,17 @@
+{
+  "format_version": "1.16.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "enderdev:motorbike_spawn_egg",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": "motorbike_spawn_egg",
+      "minecraft:entity_placer": {
+        "entity": "enderdev:motorbike"
+      }
+    }
+  }
+}

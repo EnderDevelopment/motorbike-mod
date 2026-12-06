@@ -1,0 +1,13 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Motorbike Add-on BP",
+    "description": "Adds a rideable motorbike entity you can summon and ride.",
+    "uuid": "uuid-placeholder",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 26, 40]
+  },
+  "modules": [
+    {"type": "data", "uuid": "uuid-placeholder", "version": [1, 0, 0]}
+  ]
+}
